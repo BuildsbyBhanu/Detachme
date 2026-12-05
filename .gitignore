@@ -1,0 +1,54 @@
+# ── Secrets & environment ────────────────────────────────────────
+.env
+.env.*
+!.env.example
+frontend/.env.local
+frontend/.env*.local
+
+# ── Databases ────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+detachme.db
+
+# ── Python ───────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# ── Node / Next.js ───────────────────────────────────────────────
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+.turbo/
+
+# ── Testing / coverage ───────────────────────────────────────────
+test-results/
+playwright-report/
+blob-report/
+
+# ── OS & editor ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+filelist.txt
+.idea/
+.vscode/
+*.swp
+
+# ── Build artifacts ──────────────────────────────────────────────
+dist/
+build/
+*.log
+frontend/tsconfig.tsbuildinfo

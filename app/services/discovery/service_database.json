@@ -1,0 +1,292 @@
+[
+  {
+    "name": "Amazon",
+    "domain": "amazon.com",
+    "alternative_domains": ["amazon.co.uk", "amazon.de", "amazon.fr", "amazon.ca", "amazon.com.au"],
+    "category": "Shopping",
+    "official_url": "https://www.amazon.com",
+    "deletion_url": null,
+    "privacy_url": "https://www.amazon.com/gp/privacycentral",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Facebook",
+    "domain": "facebook.com",
+    "alternative_domains": ["fb.com", "messenger.com", "whatsapp.com", "instagram.com"],
+    "category": "Social Media",
+    "official_url": "https://www.facebook.com",
+    "deletion_url": "https://www.facebook.com/help/delete-account",
+    "privacy_url": "https://www.facebook.com/settings?tab=privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Instagram",
+    "domain": "instagram.com",
+    "alternative_domains": ["instagr.am"],
+    "category": "Social Media",
+    "official_url": "https://www.instagram.com",
+    "deletion_url": "https://help.instagram.com/406939368647194",
+    "privacy_url": "https://www.instagram.com/about/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Twitter",
+    "domain": "twitter.com",
+    "alternative_domains": ["x.com", "t.co"],
+    "category": "Social Media",
+    "official_url": "https://www.twitter.com",
+    "deletion_url": "https://help.twitter.com/en/managing-your-account/how-to-deactivate-your-twitter-account",
+    "privacy_url": "https://twitter.com/en/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "LinkedIn",
+    "domain": "linkedin.com",
+    "alternative_domains": ["lnkd.in", "licdn.com"],
+    "category": "Professional",
+    "official_url": "https://www.linkedin.com",
+    "deletion_url": "https://www.linkedin.com/psettings/account-management/delete-account",
+    "privacy_url": "https://www.linkedin.com/legal/privacy-policy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Netflix",
+    "domain": "netflix.com",
+    "alternative_domains": ["netflix.com.au", "netflix.ca"],
+    "category": "Entertainment",
+    "official_url": "https://www.netflix.com",
+    "deletion_url": "https://help.netflix.com/en/node/461",
+    "privacy_url": "https://help.netflix.com/legal/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Spotify",
+    "domain": "spotify.com",
+    "alternative_domains": [],
+    "category": "Entertainment",
+    "official_url": "https://www.spotify.com",
+    "deletion_url": "https://privacy.spotify.com/home/account_info",
+    "privacy_url": "https://www.spotify.com/us/legal/website-analytics/",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "TikTok",
+    "domain": "tiktok.com",
+    "alternative_domains": ["tiktok.us", "tiktokapp.com"],
+    "category": "Social Media",
+    "official_url": "https://www.tiktok.com",
+    "deletion_url": "https://support.tiktok.com/en/Audit-and-Deletion/Account-and-profile/Deactivate-and-Delete-Your-TikTok-account",
+    "privacy_url": "https://www.tiktok.com/legal/privacy-policy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Amazon Prime Video",
+    "domain": "primevideo.com",
+    "alternative_domains": [],
+    "category": "Entertainment",
+    "official_url": "https://www.primevideo.com",
+    "deletion_url": null,
+    "privacy_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=201888390",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "PayPal",
+    "domain": "paypal.com",
+    "alternative_domains": ["paypal.me", "x.com/paypal", "venmo.com"],
+    "category": "Finance",
+    "official_url": "https://www.paypal.com",
+    "deletion_url": "https://www.paypal.com/us/smarthelp/article/how-do-i-delete-my-paypal-account-faq61",
+    "privacy_url": "https://www.paypal.com/us/legalhub/privacy-full",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Stripe",
+    "domain": "stripe.com",
+    "alternative_domains": [],
+    "category": "Finance",
+    "official_url": "https://stripe.com",
+    "deletion_url": null,
+    "privacy_url": "https://stripe.com/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Uber",
+    "domain": "uber.com",
+    "alternative_domains": ["m.uber.com", "uber.co.uk", "uber.de"],
+    "category": "Travel",
+    "official_url": "https://www.uber.com",
+    "deletion_url": "https://help.uber.com/legal/document/delete-account",
+    "privacy_url": "https://www.uber.com/legal/privacy/",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Airbnb",
+    "domain": "airbnb.com",
+    "alternative_domains": ["airbnb.co.uk", "airbnb.de", "airbnb.fr"],
+    "category": "Travel",
+    "official_url": "https://www.airbnb.com",
+    "deletion_url": "https://www.airbnb.com/help/article/3789/how-do-i-delete-my-account",
+    "privacy_url": "https://www.airbnb.com/terms-of-privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "eBay",
+    "domain": "ebay.com",
+    "alternative_domains": ["ebay.co.uk", "ebay.de", "ebay.fr", "ebay.ca"],
+    "category": "Shopping",
+    "official_url": "https://www.ebay.com",
+    "deletion_url": "https://pages.ebay.com/terms/agree.html",
+    "privacy_url": "https://www.ebay.com/usa/PrivacyPolicy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Walmart",
+    "domain": "walmart.com",
+    "alternative_domains": ["walmart.ca", "walmart.com.mx"],
+    "category": "Shopping",
+    "official_url": "https://www.walmart.com",
+    "deletion_url": null,
+    "privacy_url": "https://www.walmart.com/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Etsy",
+    "domain": "etsy.com",
+    "alternative_domains": ["etsy.co.uk", "etsy.de"],
+    "category": "Shopping",
+    "official_url": "https://www.etsy.com",
+    "deletion_url": "https://www.etsy.com/legal/policy/delete",
+    "privacy_url": "https://www.etsy.com/legal/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "AliExpress",
+    "domain": "aliexpress.com",
+    "alternative_domains": ["aliexpress.ru", "aliexpress.fr"],
+    "category": "Shopping",
+    "official_url": "https://www.aliexpress.com",
+    "deletion_url": null,
+    "privacy_url": "https://www.aliexpress.com/en/agreement/privacy.html",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Best Buy",
+    "domain": "bestbuy.com",
+    "alternative_domains": ["bestbuy.ca"],
+    "category": "Shopping",
+    "official_url": "https://www.bestbuy.com",
+    "deletion_url": null,
+    "privacy_url": "https://bestbuy.com/site/help-topics/privacy-policy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Reddit",
+    "domain": "reddit.com",
+    "alternative_domains": ["old.reddit.com", "np.reddit.com", "www.reddit.com"],
+    "category": "Social Media",
+    "official_url": "https://www.reddit.com",
+    "deletion_url": "https://www.reddit.com/purge/",
+    "privacy_url": "https://www.reddit.com/policies/privacy-policy/",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Discord",
+    "domain": "discord.com",
+    "alternative_domains": ["discordapp.com"],
+    "category": "Social Media",
+    "official_url": "https://discord.com",
+    "deletion_url": "https://support.discord.com/hc/en-us/articles/360047133111-How-do-I-delete-my-account",
+    "privacy_url": "https://discord.com/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "GitHub",
+    "domain": "github.com",
+    "alternative_domains": ["github.io", "ghs.dev"],
+    "category": "Productivity",
+    "official_url": "https://github.com",
+    "deletion_url": "https://docs.github.com/en/github/site-policy/github-account-deletion-policy",
+    "privacy_url": "https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Slack",
+    "domain": "slack.com",
+    "alternative_domains": ["slackhq.com", "slackclient.com"],
+    "category": "Productivity",
+    "official_url": "https://slack.com",
+    "deletion_url": "https://slack.com/help/articles/203330835-Delete-your-Slack-account",
+    "privacy_url": "https://slack.com/privacy-notice",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Zoom",
+    "domain": "zoom.us",
+    "alternative_domains": ["zoom.com", "us02web.zoom.us", "us04web.zoom.us"],
+    "category": "Productivity",
+    "official_url": "https://zoom.us",
+    "deletion_url": "https://support.zoom.us/hc/en-us/articles/360033252632-Delete-an-account",
+    "privacy_url": "https://zoom.us/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Notion",
+    "domain": "notion.so",
+    "alternative_domains": [],
+    "category": "Productivity",
+    "official_url": "https://www.notion.so",
+    "deletion_url": "https://www.notion.so/help/article/how-to-request-a-data-export-or-delete-your-account",
+    "privacy_url": "https://www.notion.so/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Dropbox",
+    "domain": "dropbox.com",
+    "alternative_domains": ["dropboxapi.com"],
+    "category": "Productivity",
+    "official_url": "https://www.dropbox.com",
+    "deletion_url": "https://www.dropbox.com/help/account-and-signin/delete-account",
+    "privacy_url": "https://www.dropbox.com/help/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Indeed",
+    "domain": "indeed.com",
+    "alternative_domains": ["indeed.fr", "indeed.de", "indeed.co.uk"],
+    "category": "Job Portals",
+    "official_url": "https://www.indeed.com",
+    "deletion_url": null,
+    "privacy_url": "https://www.indeed.com/privacypolicy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Glassdoor",
+    "domain": "glassdoor.com",
+    "alternative_domains": [],
+    "category": "Job Portals",
+    "official_url": "https://www.glassdoor.com",
+    "deletion_url": null,
+    "privacy_url": "https://www.glassdoor.com/privacy.htm",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Upwork",
+    "domain": "upwork.com",
+    "alternative_domains": ["upwork.co", "upwork.org"],
+    "category": "Job Portals",
+    "official_url": "https://www.upwork.com",
+    "deletion_url": "https://support.upwork.com/hc/en-us/articles/211061158-About-account-deletion-and-portfolios",
+    "privacy_url": "https://www.upwork.com/legal/privacy",
+    "unsubscribe_url": null
+  },
+  {
+    "name": "Fiverr",
+    "domain": "fiverr.com",
+    "alternative_domains": ["fiverr.io"],
+    "category": "Job Portals",
+    "official_url": "https://www.fiverr.com",
+    "deletion_url": null,
+    "privacy_url": "https://www.fiverr.com/legal/privacy",
+    "unsubscribe_url": null
+  }
+]
